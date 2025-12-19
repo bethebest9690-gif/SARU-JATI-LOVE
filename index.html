@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Saru ❤️ Jatin</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    color:white;
+    text-align:center;
+    overflow:hidden;
+}
+
+/* 🎁 Gift Screen */
+#giftScreen{
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:linear-gradient(135deg,#ff4b7d,#ff85a2);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+}
+
+#gift{
+    font-size:130px;
+    cursor:pointer;
+    animation:shake 0.6s infinite;
+}
+
+@keyframes shake{
+    0%{transform:rotate(0);}
+    25%{transform:rotate(6deg);}
+    50%{transform:rotate(0);}
+    75%{transform:rotate(-6deg);}
+    100%{transform:rotate(0);}
+}
+
+/* 🎆 Opening animation */
+.opening{
+    animation:openGift 1.5s forwards;
+}
+
+@keyframes openGift{
+    0%{transform:scale(1); opacity:1;}
+    50%{transform:scale(1.4) rotate(10deg);}
+    100%{transform:scale(2.5); opacity:0;}
+}
+
+/* ❤️ Main Content */
+#content{
+    display:none;
+    padding:40px 20px;
+    max-width:900px;
+    margin:auto;
+    overflow-y:auto;
+    height:100vh;
+}
+
+.card{
+    background:rgba(255,255,255,0.18);
+    padding:30px;
+    border-radius:20px;
+
